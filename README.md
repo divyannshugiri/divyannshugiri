@@ -13,8 +13,8 @@
 
 ## 🚀 About Me
 
-- 🎓 Bachelor of Engineering in **Information Technology** @ IIIT Pune (2025)
 - 💻 Currently working as a **Junior Developer at Kayana**
+- 🎓 Bachelor of Engineering in **Information Technology** @ IIIT Pune (2025)
 - 🌐 Experience in **Web Development, WordPress, Elementor and Full Stack Development**
 - ⚙️ Skilled in **Java, JavaScript, React, PHP, Node.js, MySQL and REST APIs**
 - ☁️ AWS Cloud Intern with hands-on experience in EC2, S3, RDS and IAM

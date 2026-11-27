@@ -110,7 +110,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3>🌐 Web Developer</h3>
-      <h4>@ Kayana (Jan 2026 – May 2026)</h4>
+      <h4>@ Kayana (Jan 2026 – June 2026)</h4>
       <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Web Developer"/>
       <ul align="left">
         <li>Developed and maintained responsive websites using <b>WordPress, Elementor, HTML, CSS and JavaScript</b>.</li>
@@ -121,7 +121,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h3>💻 Junior Developer</h3>
-      <h4>@ Kayana (June 2026 – Present)</h4>
+      <h4>@ Kayana (July 2026 – Present)</h4>
       <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Junior Developer"/>
       <ul align="left">
         <li>Developing and maintaining multiple client websites and web applications.</li>

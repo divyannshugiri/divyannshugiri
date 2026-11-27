@@ -161,14 +161,14 @@
 ## 🎓 Education
 
 - **Bachelor of Engineering – Information Technology**
-  - IIIT Pune | 2025
+  - IIIT Pune | 2023 - 2025
 
 - **Diploma – Computer Technology**
   - VYWS Polytechnic, Amravati | 2019 – 2022
   - Percentage: 89.26%
 
 - **SSC**
-  - Takhatmal English High School, Amravati | 2019
+  - Takhatmal English High School, Amravati | 2018 - 2019
 
 ---
 

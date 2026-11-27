@@ -111,7 +111,7 @@
     <td width="50%" align="center" valign="top">
       <h3>🌐 Web Developer</h3>
       <h4>@ Kayana (Jan 2026 – June 2026)</h4>
-      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Web Developer"/>
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="140" alt="Web Development Animation"/>
       <ul align="left">
         <li>Developed and maintained responsive websites using <b>WordPress, Elementor, HTML, CSS and JavaScript</b>.</li>
         <li>Implemented website features, UI enhancements and custom functionality.</li>
@@ -122,7 +122,7 @@
     <td width="50%" align="center" valign="top">
       <h3>💻 Junior Developer</h3>
       <h4>@ Kayana (July 2026 – Present)</h4>
-      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Junior Developer"/>
+      <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="140" alt="Software Developer Animation"/>
       <ul align="left">
         <li>Developing and maintaining multiple client websites and web applications.</li>
         <li>Implementing custom functionality and responsive UI enhancements.</li>
@@ -135,7 +135,7 @@
     <td width="50%" align="center" valign="top">
       <h3>🌐 Web Developer Intern</h3>
       <h4>@ Hashstar (Dec 2021 – Feb 2022)</h4>
-      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Web Developer Intern"/>
+      <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="140" alt="Coding Animation"/>
       <ul align="left">
         <li>Developed responsive e-commerce pages using <b>HTML, CSS and JavaScript</b>.</li>
         <li>Implemented backend functionality using <b>PHP and MySQL</b>.</li>
@@ -145,7 +145,7 @@
     <td width="50%" align="center" valign="top">
       <h3>☁️ AWS Cloud Virtual Intern</h3>
       <h4>@ AICTE (Jan 2024 – Mar 2024)</h4>
-      <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="120" alt="AWS Cloud Intern"/>
+      <img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="140" alt="Cloud Computing Animation"/>
       <ul align="left">
         <li>Gained hands-on experience with <b>AWS EC2, S3, RDS and IAM</b>.</li>
         <li>Learned cloud infrastructure deployment and resource management.</li>
@@ -162,9 +162,11 @@
 
 - **Bachelor of Engineering – Information Technology**
   - IIIT Pune | 2025
+
 - **Diploma – Computer Technology**
   - VYWS Polytechnic, Amravati | 2019 – 2022
   - Percentage: 89.26%
+
 - **SSC**
   - Takhatmal English High School, Amravati | 2019
 

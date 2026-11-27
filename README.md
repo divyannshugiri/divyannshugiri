@@ -15,7 +15,7 @@
 
 - 🎓 Bachelor of Engineering in **Information Technology** @ IIIT Pune (2025)
 - 💻 Currently working as a **Junior Developer at Kayana**
-- 🌐 Experienced in **Web Development, WordPress, Elementor and Full Stack Development**
+- 🌐 Experience in **Web Development, WordPress, Elementor and Full Stack Development**
 - ⚙️ Skilled in **Java, JavaScript, React, PHP, Node.js, MySQL and REST APIs**
 - ☁️ AWS Cloud Intern with hands-on experience in EC2, S3, RDS and IAM
 - 🌱 Exploring **Java, Spring Boot, Backend Development and Cloud Technologies**
@@ -25,7 +25,6 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-
 <table align="center">
   <tr>
     <td align="center" width="120">
@@ -37,11 +36,11 @@
       <br>Spring Boot
     </td>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5"/>
+      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML"/>
       <br>HTML5
     </td>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3"/>
+      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS"/>
       <br>CSS3
     </td>
   </tr>
@@ -100,7 +99,6 @@
     </td>
   </tr>
 </table>
-
 </p>
 
 ---
@@ -111,35 +109,47 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <h3>💻 Junior Developer</h3>
-      <h4>@ Kayana (Jan 2026 – Present)</h4>
-      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Developer Animation"/>
+      <h3>🌐 Web Developer</h3>
+      <h4>@ Kayana (Jan 2026 – May 2026)</h4>
+      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Web Developer"/>
       <ul align="left">
-        <li>Developing and maintaining responsive websites using <b>WordPress, Elementor, HTML, CSS and JavaScript</b>.</li>
-        <li>Implementing website features, UI enhancements and custom functionality.</li>
-        <li>Managing website updates, troubleshooting issues and improving website performance.</li>
-        <li>Working with APIs, integrations and database-driven functionality.</li>
+        <li>Developed and maintained responsive websites using <b>WordPress, Elementor, HTML, CSS and JavaScript</b>.</li>
+        <li>Implemented website features, UI enhancements and custom functionality.</li>
+        <li>Worked on website updates, troubleshooting and performance improvements.</li>
+        <li>Handled website integrations and database-driven functionality.</li>
       </ul>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>🌐 Web Developer Intern</h3>
-      <h4>@ Hashstar (Dec 2021 – Feb 2022)</h4>
-      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Web Dev Animation"/>
+      <h3>💻 Junior Developer</h3>
+      <h4>@ Kayana (June 2026 – Present)</h4>
+      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Junior Developer"/>
       <ul align="left">
-        <li>Developed responsive <b>e-commerce web pages</b> using HTML, CSS and JavaScript.</li>
-        <li>Implemented backend functionality using <b>PHP and MySQL</b>.</li>
-        <li>Collaborated remotely to deliver dynamic and user-friendly designs.</li>
+        <li>Developing and maintaining multiple client websites and web applications.</li>
+        <li>Implementing custom functionality and responsive UI enhancements.</li>
+        <li>Managing website maintenance, debugging and technical improvements.</li>
+        <li>Working with APIs, integrations and modern web development technologies.</li>
       </ul>
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td width="50%" align="center" valign="top">
+      <h3>🌐 Web Developer Intern</h3>
+      <h4>@ Hashstar (Dec 2021 – Feb 2022)</h4>
+      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="120" alt="Web Developer Intern"/>
+      <ul align="left">
+        <li>Developed responsive e-commerce pages using <b>HTML, CSS and JavaScript</b>.</li>
+        <li>Implemented backend functionality using <b>PHP and MySQL</b>.</li>
+        <li>Collaborated remotely to deliver user-friendly web designs.</li>
+      </ul>
+    </td>
+    <td width="50%" align="center" valign="top">
       <h3>☁️ AWS Cloud Virtual Intern</h3>
       <h4>@ AICTE (Jan 2024 – Mar 2024)</h4>
-      <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="120" alt="Cloud Animation"/>
+      <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="120" alt="AWS Cloud Intern"/>
       <ul align="left">
-        <li>Gained hands-on experience with AWS services including <b>EC2, S3, RDS and IAM</b>.</li>
-        <li>Learned cloud infrastructure deployment, scalability and resource management.</li>
+        <li>Gained hands-on experience with <b>AWS EC2, S3, RDS and IAM</b>.</li>
+        <li>Learned cloud infrastructure deployment and resource management.</li>
+        <li>Explored scalability and cloud computing fundamentals.</li>
       </ul>
     </td>
   </tr>
@@ -157,7 +167,6 @@
   - Percentage: 89.26%
 - **SSC**
   - Takhatmal English High School, Amravati | 2019
-  - Percentage: 74.20%
 
 ---
 

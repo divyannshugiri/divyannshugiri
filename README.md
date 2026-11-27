@@ -109,17 +109,6 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <h3>🌐 Web Developer</h3>
-      <h4>@ Kayana (Jan 2026 – June 2026)</h4>
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="140" alt="Web Development Animation"/>
-      <ul align="left">
-        <li>Developed and maintained responsive websites using <b>WordPress, Elementor, HTML, CSS and JavaScript</b>.</li>
-        <li>Implemented website features, UI enhancements and custom functionality.</li>
-        <li>Worked on website updates, troubleshooting and performance improvements.</li>
-        <li>Handled website integrations and database-driven functionality.</li>
-      </ul>
-    </td>
-    <td width="50%" align="center" valign="top">
       <h3>💻 Junior Developer</h3>
       <h4>@ Kayana (July 2026 – Present)</h4>
       <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="140" alt="Software Developer Animation"/>
@@ -128,6 +117,17 @@
         <li>Implementing custom functionality and responsive UI enhancements.</li>
         <li>Managing website maintenance, debugging and technical improvements.</li>
         <li>Working with APIs, integrations and modern web development technologies.</li>
+      </ul>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🌐 Web Developer</h3>
+      <h4>@ Kayana (Jan 2026 – June 2026)</h4>
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="140" alt="Web Development Animation"/>
+      <ul align="left">
+        <li>Developed and maintained responsive websites using <b>WordPress, Elementor, HTML, CSS and JavaScript</b>.</li>
+        <li>Implemented website features, UI enhancements and custom functionality.</li>
+        <li>Worked on website updates, troubleshooting and performance improvements.</li>
+        <li>Handled website integrations and database-driven functionality.</li>
       </ul>
     </td>
   </tr>

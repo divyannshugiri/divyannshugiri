@@ -179,10 +179,6 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="50" height="50" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:divyanshugiri34@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Gmail_Icon.png/800px-Gmail_Icon.png" width="50" height="50" alt="Gmail"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/divyannshugiri">
     <img src="https://skillicons.dev/icons?i=github" width="50" height="50" alt="GitHub"/>
   </a>
